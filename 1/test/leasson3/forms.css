@@ -1,0 +1,86 @@
+body {
+    /* רקע */
+    background-color: #346cb1;
+    /* גופן */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    /* כיוון האתר */
+    direction: rtl;
+    background-image: url(https://img.mishlohim.co.il/mishlohim/static/shared/TagsBackgroundImages/70025080/Mobile/3.png);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+h1 {
+    /* צבע טקסט */
+    color: white;
+    /* גודל טקסט */
+    font-size: 36px;
+    /* יישור טקסט */
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+h3 {
+    font-weight: normal;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.frame {
+    /* רקע */
+    background-color: rgb(114, 46, 249);
+    /* רוחב */
+    width: 90%;
+    /* רוחב מקסימלי */
+    max-width: 300px;
+    /* גובה התחלתי */
+    min-height: 500px;
+    /* מרכוז אלמנט */
+    margin: auto;
+    /* עיגול קצוות */
+    border-radius: 5px;
+    /* ריווח פנימי */
+    padding: 12px;
+}
+
+.field {
+    /* ריווח פנימי */
+    padding: 8px;
+}
+
+.field input,
+.field select,
+textarea {
+    /* רוחב */
+    width: 100%;
+    /* ריווח פנימי */
+    padding: 8px;
+    /* ריווח חיצוני עליון */
+    margin-top: 3px;
+    /* עיגול קצוות */
+    border-radius: 4px;
+    /* גבול */
+    border: 1px solid;
+    /* גודל גופן */
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    font-size: 18px;
+    padding: 8px;
+    background-color: #4CAF50;
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    margin-top: 12px;
+}
+
+textarea {
+    min-height: 100px;
+}
